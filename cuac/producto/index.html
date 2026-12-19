@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cuac — tu WhatsApp toma el pedido, lo cobra y avisa | Pato</title>
+<meta name="description" content="Para negocios que venden por pedido en México: tu cliente pide por WhatsApp o en tu tienda web, paga con QR CoDi y sabe en qué va su pedido. Prueba la demo.">
+<link rel="canonical" href="https://patologicos.com/cuac/producto/">
+<meta property="og:url" content="https://patologicos.com/cuac/producto/">
+<meta property="og:title" content="Cuac — tu WhatsApp toma el pedido, lo cobra y avisa">
+<meta property="og:description" content="Pedido, cobro con QR CoDi y seguimiento por WhatsApp. Prueba la demo.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#191A16">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--t:#191a16;--f:#f7f4ea;--lima:#c9f24a;--oliva:#4d6410;--l:#ddd7c6;--m:#5d5b52}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--f);color:var(--t);font:17px/1.5 "Hanken Grotesk",system-ui,sans-serif}
+h1,h2,h3,.marca{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(2.1rem,6vw,3.5rem);margin:.3em 0 .35em}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);margin:0 0 .5em}
+h3{font-size:1.15rem;margin:0 0 .3em}
+a{color:var(--oliva)}
+.w{max-width:1040px;margin:0 auto;padding-left:20px;padding-right:20px}
+section{padding:56px 0}
+.oscuro{background:var(--t);color:var(--f)}
+.marca{font-weight:700;font-size:1.3rem;padding:16px 0;display:flex;gap:8px;align-items:center}
+.hero{display:grid;grid-template-columns:1.35fr 1fr;gap:36px;align-items:center;padding-top:14px;padding-bottom:52px}
+.compra{background:var(--t);color:var(--f);border-radius:20px;padding:24px}
+.precio{font-family:"Space Grotesk";font-size:2.4rem;font-weight:700;line-height:1.1}
+.cta{display:block;text-align:center;background:var(--lima);color:var(--t);font-weight:700;border-radius:12px;padding:15px 18px;text-decoration:none;margin:14px 0 8px}
+.chico{font-size:.86rem;opacity:.8}
+.sub{font-size:1.15rem;color:var(--m);max-width:36ch}
+ul{padding-left:1.1em}li{margin:.3em 0}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.tarjeta{background:#fff;border:1px solid var(--l);border-radius:16px;padding:18px}
+.quejas{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none}
+.quejas li{background:#fff;border:1px solid var(--l);border-radius:16px 16px 16px 3px;padding:10px 14px}
+/* demo */
+.demo{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px;align-items:start}
+.tel,.panel{background:#fff;color:var(--t);border-radius:20px;padding:14px;font-size:.95rem}
+.tel h3,.panel h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--m)}
+.hilo{height:380px;overflow:auto;background:#efeadd;border-radius:12px;padding:10px}
+.g{width:fit-content;max-width:88%;white-space:pre-line;background:#fff;border-radius:12px;padding:8px 11px;margin:6px 0}
+.g.yo{margin-left:auto;background:#dcf5c8}
+.g img{display:block;width:150px;margin-bottom:6px}
+.resp{display:flex;flex-wrap:wrap;gap:8px;padding-top:10px;min-height:54px}
+button{font:inherit;cursor:pointer;border:1.5px solid var(--t);background:var(--t);color:#fff;border-radius:10px;padding:8px 14px}
+button.sec{background:#fff;color:var(--t)}
+.ped{border:1px solid var(--l);border-radius:12px;padding:12px;margin:8px 0}
+.estado{display:inline-block;background:var(--lima);border-radius:99px;padding:1px 10px;font-size:.8rem;font-weight:700}
+details{border-bottom:1px solid var(--l);padding:14px 0}summary{cursor:pointer;font-weight:700}
+input{font:inherit;width:100%;border-radius:12px;border:1px solid #55564e;background:#26271f;color:#fff;padding:13px 14px;margin:6px 0 0}
+.barra{position:fixed;left:0;right:0;bottom:0;background:var(--t);padding:10px 16px;transform:translateY(110%);transition:transform .25s}
+.barra.ver{transform:none}.barra .cta{margin:0 auto;max-width:420px}
+footer{padding:28px 0 90px;font-size:.86rem;color:var(--m)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;gap:18px;padding-bottom:36px}.sub{font-size:1.05rem}.compra{padding:18px}section{padding:40px 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.barra{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="w"><div class="marca">
+  <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#191a16"/><circle cx="14" cy="14" r="7" fill="#c9f24a"/><path d="M19 14h9l-4 5h-6z" fill="#ff9f1c"/><circle cx="15" cy="12" r="1.6" fill="#191a16"/></svg>
+  <a href="../" style="color:inherit;text-decoration:none">Cuac</a>
+  <a href="../" style="margin-left:auto;font-size:1rem">Blog</a>
+</div></header>
+
+<main>
+<div class="w hero">
+  <div>
+    <h1>Tu WhatsApp toma el pedido, lo cobra y avisa.</h1>
+    <p class="sub">Para negocios que venden por pedido: tu cliente pide por chat o en tu tienda web, paga con un QR CoDi y sabe en qué va. <a href="#demo">Pruébalo aquí abajo.</a></p>
+  </div>
+  <div class="compra" id="caja">
+    <div class="chico">Precio de fundador · primeros negocios</div>
+    <div class="precio"><span data-precio="instalacion"></span></div>
+    <div>de instalación + <b data-precio="mensual"></b> al mes<br>Sin porcentaje por venta.</div>
+    <a class="cta" data-wa href="#">Quiero Cuac en mi negocio</a>
+    <div class="chico">Te abre WhatsApp. En esta página no se cobra nada.</div>
+  </div>
+</div>
+
+<section class="w" style="padding-top:8px">
+  <h2>Cada venta son cinco mensajes que contestas a mano</h2>
+  <ul class="quejas">
+    <li>«¿Qué tienes y cuánto cuesta?»</li>
+    <li>«¿Me pasas la cuenta?»</li>
+    <li>«Ya te deposité, ¿lo viste?»</li>
+    <li>«¿Sí quedó mi pedido?»</li>
+    <li>«¿Ya salió?»</li>
+  </ul>
+  <p>Y mientras contestas, no estás preparando. Cuac contesta esos cinco y a ti te deja la lista de lo que ya está pagado.</p>
+</section>
+
+<section class="oscuro" id="demo">
+  <div class="w">
+    <h2>Pruébalo: primero compras, luego eres el dueño</h2>
+    <p class="chico">Demostración simulada en tu navegador. No se manda ningún mensaje ni se cobra dinero. «La Migaja» es un negocio inventado.</p>
+    <div class="demo">
+      <div class="tel"><h3>WhatsApp de tu cliente</h3><div class="hilo" id="hilo" aria-live="polite"></div><div class="resp" id="resp"></div></div>
+      <div class="panel"><h3>Tu panel</h3><div id="panel"><p>Aquí aparece el pedido cuando tu cliente confirma.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="w">
+  <h2>Qué incluye</h2>
+  <div class="rejilla">
+    <div class="tarjeta"><h3>Tu tienda web</h3>Tu catálogo con precios en un enlace que puedes poner en tu perfil.</div>
+    <div class="tarjeta"><h3>Asistente por WhatsApp</h3>Toma el pedido, pregunta si es envío o recoger y pide la dirección. Si no entiende, te pasa el chat.</div>
+    <div class="tarjeta"><h3>Cobro con QR CoDi</h3>El dinero va a tu cuenta. El pedido se marca pagado cuando el proveedor lo confirma, no cuando te mandan una captura.</div>
+    <div class="tarjeta"><h3>Avisos al cliente</h3>Pagado, preparando, en camino y entregado, con un toque desde tu panel.</div>
+    <div class="tarjeta"><h3>Panel de pedidos</h3>Qué está pagado, qué falta y quién quiere hablar contigo.</div>
+    <div class="tarjeta"><h3>Puerta para tu agente de IA</h3>Un agente compatible con MCP puede consultar y mover pedidos. No puede marcar pagos.</div>
+  </div>
+</section>
+
+<section class="w" style="padding-top:0">
+  <h2>Cómo empezamos</h2>
+  <div class="rejilla">
+    <div class="tarjeta"><h3>1. Nos mandas tu menú</h3>Productos, precios y si haces envíos. Con foto de tu lista basta.</div>
+    <div class="tarjeta"><h3>2. Conectamos cobro y número</h3>Tu cuenta de CoDi y la línea de WhatsApp del asistente. Hacemos juntos un cobro real de prueba.</div>
+    <div class="tarjeta"><h3>3. Compartes tu enlace</h3>Tus clientes piden y tú ves los pedidos entrar.</div>
+  </div>
+  <p><b>Lo que debes saber:</b> Cuac es un producto nuevo. Buscamos a los primeros negocios y por eso el precio de fundador. No lo abres a tus clientes hasta que tu cobro y tu WhatsApp pasen la prueba.</p>
+</section>
+
+<section class="w" style="padding-top:0">
+  <h2>Preguntas</h2>
+  <details><summary>¿CoDi cobra comisión?</summary><p>CoDi no cobra comisión por transacción. Nuestro precio tampoco lleva porcentaje por venta. Si Meta te cobra algún mensaje de WhatsApp, se paga aparte, directo a Meta.</p></details>
+  <details><summary>¿Qué necesita mi cliente?</summary><p>WhatsApp o el enlace de tu tienda, y la app de su banco con CoDi activado. No instala nada nuevo.</p></details>
+  <details><summary>¿Y si todavía no tengo CoDi?</summary><p>Puedes empezar cobrando por transferencia o efectivo: el asistente toma el pedido y tú confirmas el pago en el panel. Activar el cobro CoDi automático requiere una cuenta a tu nombre y puede tardar varios días hábiles.</p></details>
+  <details><summary>¿Uso mi número de siempre?</summary><p>Recomendamos un número aparte para el asistente. Un número conectado a la plataforma de Meta puede dejar de funcionar en la app normal de WhatsApp; lo revisamos contigo antes de mover nada.</p></details>
+  <details><summary>¿Qué pasa si el asistente no entiende?</summary><p>No inventa. Lo vuelve a preguntar y, si no, se detiene y te avisa para que contestes tú. El cliente también puede escribir «persona» cuando quiera.</p></details>
+  <details><summary>¿Puede equivocarse en un precio?</summary><p>Los precios y totales salen de tu catálogo, no de un texto generado.</p></details>
+</section>
+
+<section class="oscuro">
+  <div class="w" style="max-width:560px;text-align:center">
+    <h2>¿Lo ponemos en tu negocio?</h2>
+    <p>Escribe qué vendes y te contestamos por WhatsApp.</p>
+    <input id="giro" placeholder="Ej. pasteles sobre pedido" maxlength="80" aria-label="Qué vendes">
+    <a class="cta" data-wa href="#">Quiero Cuac en mi negocio</a>
+    <p class="chico">Precio de fundador: <span data-precio="instalacion"></span> de instalación + <span data-precio="mensual"></span> al mes.</p>
+  </div>
+</section>
+</main>
+
+<footer class="w">Cuac es un producto de <a href="https://patologicos.com/">Patológicos</a>. CoDi es una marca de Banco de México; WhatsApp, de Meta. No somos parte de ninguno de los dos.</footer>
+<div class="barra" id="barra"><a class="cta" data-wa href="#">Quiero Cuac · <span data-precio="instalacion"></span></a></div>
+
+<script>
+// Precio y contacto: una sola fuente.
+const PRECIO = { instalacion: "$2,900", mensual: "$790" };
+const WHATSAPP = "525661317471";
+
+const enProduccion = /(^|\.)patologicos\.com$/.test(location.hostname);
+if (enProduccion) {
+  window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); };
+  gtag("js", new Date()); gtag("config", "G-XESKPMDFSR");
+  const s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=G-XESKPMDFSR"; document.head.append(s);
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+  fbq("init", "1476266257879276"); fbq("track", "PageView");
+}
+const medir = (nombre, meta) => { if (window.gtag) gtag("event", nombre, { producto: "cuac" }); if (window.fbq && meta) fbq("track", meta, { content_name: "cuac" }); };
+
+const $ = (s) => document.querySelector(s);
+document.querySelectorAll("[data-precio]").forEach((e) => e.textContent = PRECIO[e.dataset.precio]);
+function enlace() {
+  const giro = $("#giro").value.trim();
+  return `https://wa.me/${WHATSAPP}?text=` + encodeURIComponent(`Hola, vengo de la página de Cuac. Quiero Cuac en mi negocio${giro ? `: vendo ${giro}` : ""}.`);
+}
+const ponerEnlaces = () => document.querySelectorAll("[data-wa]").forEach((a) => a.href = enlace());
+ponerEnlaces(); $("#giro").addEventListener("input", ponerEnlaces);
+document.querySelectorAll("[data-wa]").forEach((a) => a.addEventListener("click", () => medir("whatsapp_click", "Contact")));
+new IntersectionObserver(([e]) => $("#barra").classList.toggle("ver", !e.isIntersecting && e.boundingClientRect.top < 0)).observe($("#caja"));
+
+// Demo: los mismos textos que manda el asistente.
+const el = (tag, clase, texto) => { const e = document.createElement(tag); if (clase) e.className = clase; if (texto) e.textContent = texto; return e; };
+const hilo = $("#hilo"), resp = $("#resp"), panel = $("#panel");
+let estado = "";
+function globo(texto, yo, qr) {
+  const g = el("div", "g" + (yo ? " yo" : ""));
+  if (qr) { const i = el("img"); i.src = "qr-demo.svg"; i.alt = "Código QR de demostración"; i.onload = abajo; g.append(i); }
+  g.append(texto.replace(/\*/g, "")); hilo.append(g); abajo();
+}
+const abajo = () => { hilo.scrollTop = hilo.scrollHeight; };
+function opciones(...ops) {
+  resp.replaceChildren(...ops.map(([texto, fn, sec]) => { const b = el("button", sec ? "sec" : "", texto); b.type = "button"; b.onclick = fn; return b; }));
+}
+function turno(dice, contesta, sigue, qr) {
+  globo(dice, true); opciones();
+  setTimeout(() => { globo(contesta, false, qr); sigue(); }, 500);
+}
+function pintarPanel() {
+  const card = el("div", "ped");
+  card.append(el("b", "", "K7M2Q · $61 "), el("span", "estado", { nuevo: "Esperando pago", pagado: "Pagado", preparando: "Preparando", listo: "Entregado" }[estado]),
+    el("div", "", "2 × Concha, 1 × Café de olla"), el("div", "", "Ana · pasa a recoger"));
+  const avanzar = (a, texto, despues) => { const b = el("button", "", texto); b.onclick = () => { estado = a; pintarPanel(); globo(despues); }; card.append(b); };
+  if (estado === "pagado") avanzar("preparando", "Preparar", "Tu pedido *K7M2Q* se está preparando 👩‍🍳");
+  if (estado === "preparando") avanzar("listo", "Entregado", "Pedido *K7M2Q* entregado. ¡Gracias! 🎉");
+  panel.replaceChildren(card);
+  if (estado === "listo") { const b = el("button", "sec", "Repetir la demo"); b.onclick = inicio; panel.append(b); medir("demo_completa"); }
+}
+function inicio() {
+  estado = ""; hilo.replaceChildren(); panel.replaceChildren(el("p", "", "Aquí aparece el pedido cuando tu cliente confirma."));
+  opciones(["Hola", () => turno("Hola",
+    "¡Hola! Soy el asistente de *La Migaja*. Esto tenemos:\n\n1. Concha · $18\n2. Café de olla · $25\n3. Rol de canela · $32\n\nDime qué quieres.",
+    () => opciones(["2 conchas y un café", pedir]))]);
+}
+const pedir = () => turno("2 conchas y un café", "Llevas:\n• 2 × Concha · $36\n• 1 × Café de olla · $25\n*Total: $61*\n\n¿Algo más? Si no, escribe *listo*.", () => opciones(["listo", nombre]));
+const nombre = () => turno("listo", "¿A nombre de quién va?", () => opciones(["Ana", confirmar]));
+const confirmar = () => turno("Ana", "Confirma tu pedido:\n2 × Concha, 1 × Café de olla\n*Total: $61*\nA nombre de Ana, pasas a recogerlo.\n\nResponde *sí* para generar tu QR.", () => opciones(["sí", cobrar]));
+const cobrar = () => turno("sí", "Pedido *K7M2Q* registrado. Paga $61 escaneando este QR CoDi con la app de tu banco. En cuanto entre el pago te aviso aquí.", () => {
+  estado = "nuevo"; pintarPanel();
+  opciones(["Simular que ya pagó", pagar]);
+}, true);
+function pagar() {
+  opciones(); estado = "pagado";
+  globo("Recibí tu pago de $61 ✅ Tu pedido *K7M2Q* ya entró.");
+  pintarPanel(); medir("demo_pago");
+  panel.append(el("p", "", "Ahora eres el dueño: toca «Preparar» y mira el chat."));
+}
+inicio();
+</script>
+</body>
+</html>

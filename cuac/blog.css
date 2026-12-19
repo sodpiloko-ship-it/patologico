@@ -1,0 +1,21 @@
+:root{--t:#191a16;--f:#f7f4ea;--lima:#c9f24a;--oliva:#4d6410;--l:#ddd7c6;--m:#5d5b52}
+*{box-sizing:border-box}
+body{margin:0;background:var(--f);color:var(--t);font:18px/1.65 "Hanken Grotesk",system-ui,sans-serif}
+header,main,footer{max-width:720px;margin:0 auto;padding-left:20px;padding-right:20px}
+header{display:flex;gap:10px;align-items:center;padding-top:18px;padding-bottom:18px}
+header a{color:inherit;text-decoration:none}
+header .marca{display:flex;gap:8px;align-items:center;font:700 1.3rem "Space Grotesk",system-ui,sans-serif}
+header .fin{margin-left:auto;font-weight:700;color:var(--oliva)}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2rem,6vw,3rem);margin:.4em 0 .35em}
+h2{font-size:1.45rem;margin:1.7em 0 .5em}
+a{color:var(--oliva)}
+.sello{display:inline-block;background:var(--t);color:var(--lima);border-radius:99px;padding:2px 12px;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.meta{color:var(--m);font-size:.9rem}
+.entrada{display:block;background:#fff;border:1px solid var(--l);border-radius:18px;padding:22px;color:inherit;text-decoration:none;margin:12px 0}
+.entrada h2{margin:.4em 0 .3em}
+.oferta{background:var(--t);color:var(--f);border-radius:18px;padding:22px;margin:40px 0}
+.oferta h2,.oferta h3{margin-top:0}
+.cta{display:inline-block;background:var(--lima);color:var(--t);font-weight:700;border-radius:12px;padding:12px 18px;text-decoration:none}
+li{margin:.35em 0}
+footer{padding-top:24px;padding-bottom:40px;font-size:.86rem;color:var(--m);border-top:1px solid var(--l)}
